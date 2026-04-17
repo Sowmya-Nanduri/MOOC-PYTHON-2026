@@ -1,0 +1,7 @@
+current_year = int(input("Year: "))
+next_year = current_year + 1
+while True:
+    if (next_year % 4 == 0) and (next_year % 100 != 0 or next_year % 400 == 0):
+        print(f"The next leap year after {current_year} is {next_year}")
+        break
+    next_year += 1
